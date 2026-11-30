@@ -1,0 +1,11 @@
+{
+ "agent": "ofertas-electricista",
+ "title": "test ofertas-electricista (dry run)",
+ "budget_usd": 5,
+ "vault_ids": [],
+ "resources": [
+   {"path": "./agents/ofertas-electricista/memory_store-perfil.yaml", "access": "read_only"},
+   {"path": "./agents/ofertas-electricista/memory_store-ofertas.yaml", "access": "read_only"}
+ ],
+ "dry_run": true
+}

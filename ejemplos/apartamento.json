@@ -1,0 +1,45 @@
+{
+  "titulo": "INSTALACIONES ELECTRICAS - PLANTA",
+  "proyecto": "APARTAMENTO TIPO 2 ALCOBAS (EJERCICIO)",
+  "disenador": "ESTUDIANTE",
+  "sistema": "120/240 1F",
+  "escala": "1:50",
+  "muros": [
+    [[0, 0], [9, 0], [9, 7], [0, 7], [0, 0]],
+    [[4, 0], [4, 3.2]],
+    [[4, 4.2], [4, 7]],
+    [[6.5, 3.5], [9, 3.5]],
+    [[6.5, 3.5], [6.5, 7]],
+    [[0, 3.5], [3, 3.5]]
+  ],
+  "medidor": {"x": -1.2, "y": 1.0},
+  "tablero": {"nombre": "TP", "x": 0.6, "y": 1.0},
+  "elementos": [
+    {"tipo": "luminaria", "x": 2.0, "y": 1.8, "circuito": "C1", "etiqueta": "Sala"},
+    {"tipo": "luminaria", "x": 2.0, "y": 5.2, "circuito": "C1", "etiqueta": "Alcoba 1"},
+    {"tipo": "luminaria", "x": 5.2, "y": 5.5, "circuito": "C1", "etiqueta": "Alcoba 2"},
+    {"tipo": "luminaria", "x": 7.8, "y": 5.2, "circuito": "C1", "etiqueta": "Baño"},
+    {"tipo": "luminaria", "x": 6.5, "y": 1.8, "circuito": "C1", "etiqueta": "Cocina"},
+    {"tipo": "interruptor", "x": 0.4, "y": 2.8, "circuito": "C1"},
+    {"tipo": "interruptor", "x": 0.4, "y": 3.9, "circuito": "C1"},
+    {"tipo": "interruptor", "x": 4.3, "y": 4.5, "circuito": "C1"},
+    {"tipo": "interruptor", "x": 6.8, "y": 3.8, "circuito": "C1"},
+    {"tipo": "toma", "x": 0.3, "y": 2.0, "circuito": "C2"},
+    {"tipo": "toma", "x": 3.7, "y": 1.0, "circuito": "C2"},
+    {"tipo": "toma", "x": 0.3, "y": 5.0, "circuito": "C2"},
+    {"tipo": "toma", "x": 3.7, "y": 6.0, "circuito": "C2"},
+    {"tipo": "toma", "x": 4.3, "y": 6.6, "circuito": "C2"},
+    {"tipo": "toma_gfci", "x": 5.0, "y": 0.3, "circuito": "C3", "etiqueta": "Mesón"},
+    {"tipo": "toma_gfci", "x": 7.5, "y": 0.3, "circuito": "C3", "etiqueta": "Mesón"},
+    {"tipo": "toma_gfci", "x": 8.7, "y": 4.5, "circuito": "C3", "etiqueta": "Baño"},
+    {"tipo": "toma_220", "x": 8.7, "y": 1.5, "circuito": "C4", "etiqueta": "Estufa"},
+    {"tipo": "salida_especial", "x": 8.7, "y": 6.5, "circuito": "C5", "etiqueta": "Calentador"}
+  ],
+  "circuitos": [
+    {"id": "C1", "descripcion": "Iluminación", "salidas": 5, "carga_w": 500, "tension_v": 120, "longitud_m": 18},
+    {"id": "C2", "descripcion": "Tomas generales", "salidas": 5, "carga_w": 900, "tension_v": 120, "longitud_m": 16},
+    {"id": "C3", "descripcion": "Tomas cocina y baño GFCI", "salidas": 3, "carga_w": 1500, "tension_v": 120, "longitud_m": 14},
+    {"id": "C4", "descripcion": "Estufa eléctrica", "salidas": 1, "carga_w": 6000, "tension_v": 240, "longitud_m": 12},
+    {"id": "C5", "descripcion": "Calentador de agua", "salidas": 1, "carga_w": 3000, "tension_v": 240, "longitud_m": 15, "continua": true}
+  ]
+}

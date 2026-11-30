@@ -1,0 +1,2 @@
+name: ofertas-vistas
+description: vistas.md lists every offer already reported, one line each. The agent reads it to skip old offers and appends the offers of each real run.

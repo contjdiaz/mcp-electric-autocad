@@ -1,0 +1,32 @@
+name: ofertas-electricista
+config:
+  type: cloud
+  networking:
+    type: limited
+    allow_mcp_servers: false       # no MCP servers
+    allow_package_managers: false  # installs nothing
+    # Only the job sites in criterios.md. "x.com" matches only x.com; "*.x.com" matches its subdomains.
+    allowed_hosts:
+      - elempleo.com
+      - "*.elempleo.com"
+      - "*.computrabajo.com"
+      - computrabajo.com.co
+      - "*.computrabajo.com.co"
+      - magneto365.com
+      - "*.magneto365.com"
+      - serviciodeempleo.gov.co
+      - "*.serviciodeempleo.gov.co"
+      - buscadordeempleo.gov.co
+      - "*.buscadordeempleo.gov.co"
+      - epm.com.co
+      - "*.epm.com.co"
+      - isa.co
+      - "*.isa.co"
+      - celsia.com
+      - "*.celsia.com"
+      - enel.com.co
+      - "*.enel.com.co"
+      - "*.siemens.com"
+      - "*.se.com"
+      - careers.abb
+      - "*.abb.com"

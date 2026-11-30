@@ -1,0 +1,7 @@
+name: ofertas-electricista lunes
+deployment_file: deployment-lunes.yaml
+schedule: {type: cron, expression: "0 6 * * 1", timezone: America/Bogota}
+budget: {type: limit, max_list_cost: {amount: "500", currency: USD}}   # cents: "500" = USD 5 per run
+resources:
+  - {path: ./memory_store-perfil.yaml, access: read_only}    # rules: the agent reads web pages, so it cannot change them
+  - {path: ./memory_store-ofertas.yaml, access: read_write}  # state: the agent appends the offers it reported

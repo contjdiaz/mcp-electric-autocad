@@ -1,0 +1,71 @@
+# Catálogo curado. 'buscar' es la consulta recomendada para encontrar la versión vigente en la web,
+# porque las URL internas de las entidades cambian con frecuencia.
+- titulo: RETIE - Reglamento Técnico de Instalaciones Eléctricas
+  tipo: reglamento
+  url: https://www.minenergia.gov.co
+  buscar: RETIE Resolución 40117 de 2024 MinEnergía texto vigente
+  temas: [normativa, retie, seguridad, puesta a tierra, colores, certificacion]
+  descripcion: Reglamento obligatorio en Colombia. Gratuito en el sitio del Ministerio de Minas y Energía.
+
+- titulo: RETILAP - Reglamento Técnico de Iluminación y Alumbrado Público
+  tipo: reglamento
+  url: https://www.minenergia.gov.co
+  buscar: RETILAP MinEnergía texto vigente
+  temas: [normativa, iluminacion, alumbrado]
+  descripcion: Niveles de iluminación y requisitos de diseño de alumbrado.
+
+- titulo: NTC 2050 - Código Eléctrico Colombiano
+  tipo: norma
+  url: https://www.icontec.org
+  buscar: NTC 2050 segunda actualización ICONTEC
+  temas: [normativa, ntc 2050, calibres, protecciones, ampacidad, caida de tension, gfci]
+  descripcion: Norma de ICONTEC basada en el NEC. Se compra; muchas universidades tienen acceso por biblioteca.
+
+- titulo: NFPA 70 (NEC) - acceso de lectura gratuito
+  tipo: norma
+  url: https://www.nfpa.org
+  buscar: NFPA 70 free access read online
+  temas: [normativa, nec, calibres, protecciones]
+  descripcion: El NEC original en inglés; la NFPA ofrece lectura en línea gratuita con registro. Útil para entender la NTC 2050.
+
+- titulo: CONTE - Consejo Profesional Nacional de Ingenierías Eléctrica, Mecánica y Afines
+  tipo: entidad
+  url: https://www.conte.org.co
+  buscar: CONTE matrícula profesional ingeniero electricista trámite
+  temas: [matricula, entrevista, ejercicio profesional]
+  descripcion: Trámite de la matrícula profesional, requisito para firmar diseños y declaraciones RETIE.
+
+- titulo: ONAC - Organismo Nacional de Acreditación
+  tipo: entidad
+  url: https://onac.org.co
+  buscar: ONAC organismos de inspección RETIE acreditados
+  temas: [certificacion, inspeccion, retie]
+  descripcion: Consulta de organismos de inspección acreditados para RETIE.
+
+- titulo: CREG - Comisión de Regulación de Energía y Gas
+  tipo: entidad
+  url: https://www.creg.gov.co
+  buscar: CREG energía reactiva resolución vigente
+  temas: [factor de potencia, regulacion, tarifas]
+  descripcion: Regulación del sector, incluido el cobro de energía reactiva.
+
+- titulo: Ayuda de AutoCAD (Autodesk)
+  tipo: software
+  url: https://help.autodesk.com
+  buscar: AutoCAD 2027 ayuda DATAEXTRACTION ATTDEF XREF español
+  temas: [autocad, bloques, atributos, capas, layouts, xref]
+  descripcion: Documentación oficial de comandos.
+
+- titulo: Base de símbolos IEC 60617
+  tipo: norma
+  url: https://std.iec.ch/iec60617
+  buscar: IEC 60617 graphical symbols database
+  temas: [simbologia, planos, convenciones]
+  descripcion: Base de datos de símbolos gráficos para diagramas (requiere suscripción para el detalle).
+
+- titulo: ezdxf - documentación
+  tipo: software
+  url: https://ezdxf.readthedocs.io
+  buscar: ezdxf documentation
+  temas: [dxf, programacion, automatizacion]
+  descripcion: Librería Python que usa este MCP para leer y escribir DXF. Útil si quieres automatizar tus propios planos.

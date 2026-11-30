@@ -1,0 +1,5 @@
+name: ofertas-electricista
+description: "Every Monday, finds new junior electrical design job offers in Bogota or remote in Colombia, scores them against the candidate profile, and drafts one cover letter per offer. It never applies."
+model:
+  id: claude-sonnet-5-5
+  effort: medium

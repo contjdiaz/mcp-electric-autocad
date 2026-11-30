@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "planos": {
+      "command": "uv",
+      "args": ["run", "--quiet", "--directory", "C:/Proyectos_Prueba/richard", "planos-mcp"]
+    }
+  }
+}

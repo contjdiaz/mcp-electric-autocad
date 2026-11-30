@@ -1,0 +1,69 @@
+- id: P01
+  tema: planos
+  nivel: 1
+  pregunta: ¿Qué debe contener como mínimo un plano eléctrico de una vivienda?
+  respuesta: >-
+    Planta con salidas de iluminación, tomas, interruptores y salidas especiales; circuitos
+    numerados y su recorrido; ubicación del tablero, medidor y acometida; cuadro de cargas;
+    diagrama unifilar; convenciones (simbología); notas y especificaciones; y rótulo con proyecto,
+    escala, fecha, revisión, diseñador y matrícula profesional.
+  fuente: Práctica de diseño; RETIE (contenido de los diseños).
+
+- id: P02
+  tema: planos
+  nivel: 1
+  pregunta: ¿Qué es un diagrama unifilar y qué información debes leer en él?
+  respuesta: >-
+    Es la representación de la instalación con una sola línea por circuito, sin importar cuántos
+    conductores tenga. Muestra la fuente (transformador o acometida), medidor, protecciones
+    principales y de cada circuito, tableros, calibres, tensiones y la puesta a tierra.
+  fuente: Práctica de diseño eléctrico.
+
+- id: P03
+  tema: planos
+  nivel: 1
+  pregunta: ¿Qué columnas tiene un cuadro de cargas y para qué sirve?
+  respuesta: >-
+    Circuito, descripción, número de salidas, carga (W o VA), tensión, fase asignada, corriente,
+    protección, calibre y caída de tensión; al final, totales y carga por fase. Sirve para
+    dimensionar el tablero, la acometida y para balancear las fases.
+  fuente: Práctica de diseño eléctrico.
+
+- id: P04
+  tema: planos
+  nivel: 2
+  pregunta: En un plano ves una línea que sale de una salida hacia el tablero con una flecha y el texto "C3". ¿Qué significa?
+  respuesta: >-
+    Es el retorno (home run) del circuito 3 al tablero: indica que esa salida y las conectadas a ella
+    pertenecen al circuito 3 y que la canalización sigue hasta el tablero aunque no se dibuje completa.
+  fuente: Convenciones habituales de planos eléctricos.
+
+- id: P05
+  tema: planos
+  nivel: 1
+  pregunta: ¿Qué diferencia hay entre un plano de diseño y un plano récord (as-built)?
+  respuesta: >-
+    El de diseño muestra lo que se planeó construir. El récord refleja lo que realmente se construyó,
+    con los cambios de obra. El récord es el que sirve para mantenimiento y para la inspección final.
+  fuente: Práctica de obra.
+
+- id: P06
+  tema: planos
+  nivel: 2
+  pregunta: ¿Por qué se balancean las fases en un cuadro de cargas y cómo se mide el desbalance?
+  respuesta: >-
+    Para que las fases lleven corrientes parecidas: así se reduce la corriente del neutro, las
+    pérdidas y se aprovecha mejor el transformador y la acometida. Una forma simple es
+    (carga de la fase mayor − carga de la fase menor) / carga de la fase mayor. Muchos diseñadores
+    buscan 10 % o menos, según el criterio del proyecto.
+  fuente: Práctica de diseño eléctrico.
+
+- id: P07
+  tema: planos
+  nivel: 2
+  pregunta: ¿Cómo distingues en un plano una luminaria de techo, un tomacorriente y un interruptor según la simbología IEC?
+  respuesta: >-
+    Luminaria: círculo con aspa (X). Tomacorriente: círculo o semicírculo con líneas que
+    representan los contactos. Interruptor: círculo pequeño con una línea inclinada y una marca por
+    cada polo o cada efecto. Siempre confirma con el cuadro de convenciones del plano.
+  fuente: IEC 60617; convenciones del proyecto.

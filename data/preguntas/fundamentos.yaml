@@ -1,0 +1,55 @@
+# Niveles: 1 básico · 2 intermedio · 3 entrevista técnica
+- id: F01
+  tema: fundamentos
+  nivel: 1
+  pregunta: Un circuito monofásico de 120 V alimenta una carga resistiva de 1800 W. ¿Qué corriente circula?
+  respuesta: 15 A (I = P / V = 1800 / 120).
+  explicacion: Con carga resistiva el factor de potencia es 1, así que P = V·I.
+  fuente: Ley de Ohm y potencia eléctrica.
+
+- id: F02
+  tema: fundamentos
+  nivel: 1
+  pregunta: Explica la diferencia entre potencia activa, reactiva y aparente, con sus unidades.
+  respuesta: >-
+    Activa (P, W) es la que se convierte en trabajo o calor. Reactiva (Q, VAr) es la que intercambian
+    los campos magnéticos y eléctricos y no produce trabajo neto. Aparente (S, VA) es V·I y se
+    relaciona con las otras dos por S² = P² + Q². El factor de potencia es P / S.
+  fuente: Teoría de circuitos AC.
+
+- id: F03
+  tema: fundamentos
+  nivel: 2
+  pregunta: Una carga trifásica de 10 kW con fp 0,8 se alimenta a 208 V entre fases. ¿Qué corriente de línea toma?
+  respuesta: Aproximadamente 34,7 A. I = P / (√3 · V · fp) = 10000 / (1,732 · 208 · 0,8).
+  explicacion: En trifásico balanceado P = √3 · V_línea · I_línea · fp.
+  fuente: Teoría de circuitos trifásicos.
+
+- id: F04
+  tema: fundamentos
+  nivel: 2
+  pregunta: ¿Por qué se corrige el factor de potencia en una industria?
+  respuesta: >-
+    Para bajar la corriente que toma la carga para la misma potencia activa. Eso reduce pérdidas
+    en conductores y transformadores, mejora la regulación de tensión, libera capacidad del
+    transformador y evita cobros por energía reactiva que regula la CREG.
+  fuente: CREG (cobro de energía reactiva); teoría de potencia.
+
+- id: F05
+  tema: fundamentos
+  nivel: 1
+  pregunta: En un sistema monofásico trifilar 120/240 V, ¿qué tensiones hay disponibles y qué corriente lleva el neutro?
+  respuesta: >-
+    120 V entre cada fase y el neutro, 240 V entre las dos fases. El neutro lleva la diferencia
+    (desbalance) entre las corrientes de las dos fases; con carga balanceada lleva casi cero.
+  fuente: NTC 2050, sistemas de distribución residencial.
+
+- id: F06
+  tema: fundamentos
+  nivel: 3
+  pregunta: ¿Qué pasa en una instalación 120/240 V si se abre (se corta) el neutro de la acometida?
+  respuesta: >-
+    Las cargas de 120 V de las dos fases quedan en serie a 240 V. La fase con menos carga recibe
+    más tensión y puede quemar equipos; la otra queda con tensión baja. Por eso el neutro no lleva
+    protección ni interruptor y su conexión se revisa en la inspección.
+  fuente: Análisis de circuitos; práctica de instalaciones.

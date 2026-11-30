@@ -1,0 +1,9 @@
+tools:
+  - type: agent_toolset_20260401
+    default_config: {enabled: true, permission_policy: {type: auto}}
+    configs:
+      # bash: only for `date` and folders. auto lets the server deny risky calls (a POST to a job site).
+      - {name: bash, enabled: true, permission_policy: {type: auto}}
+      # The web tools are the input of this job. With limited networking they reach only allowed_hosts.
+      - {name: web_search, enabled: true}
+      - {name: web_fetch, enabled: true}

@@ -1,0 +1,81 @@
+- id: N01
+  tema: normativa
+  nivel: 1
+  pregunta: ¿Qué es el RETIE, quién lo expide y cuál es su objetivo?
+  respuesta: >-
+    Es el Reglamento Técnico de Instalaciones Eléctricas de Colombia, de cumplimiento obligatorio.
+    Lo expide el Ministerio de Minas y Energía. Su objetivo es proteger la vida y la salud de las
+    personas, la vida animal y vegetal y el medio ambiente, previniendo los riesgos de origen eléctrico.
+  explicacion: La versión que se cita en 2024-2026 es la Resolución 40117 de 2024 del MinEnergía; confirma en el sitio del Ministerio si hay una más reciente.
+  fuente: RETIE, objeto y campo de aplicación.
+
+- id: N02
+  tema: normativa
+  nivel: 2
+  pregunta: ¿Cuál es la relación entre el RETIE y la NTC 2050?
+  respuesta: >-
+    El RETIE es un reglamento técnico (ley, obligatorio). La NTC 2050 es el Código Eléctrico
+    Colombiano, una norma técnica de ICONTEC basada en el NEC (NFPA 70). El RETIE remite a la
+    NTC 2050 y vuelve obligatorias partes de ella para las instalaciones de uso final.
+  explicacion: Históricamente el RETIE hizo obligatorios los primeros siete capítulos de la NTC 2050; verifica el alcance en la versión vigente.
+  fuente: RETIE; NTC 2050 (ICONTEC).
+
+- id: N03
+  tema: normativa
+  nivel: 2
+  pregunta: ¿Cómo se demuestra que una instalación eléctrica cumple el RETIE?
+  respuesta: >-
+    Con la certificación de conformidad: la declaración de cumplimiento que firma el profesional
+    competente que construyó la instalación (con matrícula profesional) y, para las instalaciones
+    que el reglamento exige, el dictamen de inspección de un organismo de inspección acreditado por
+    el ONAC. El operador de red pide esta certificación para energizar.
+  fuente: RETIE, capítulo de demostración de la conformidad.
+
+- id: N04
+  tema: normativa
+  nivel: 1
+  pregunta: Según el código de colores del RETIE, ¿de qué color son las fases, el neutro y la tierra en un sistema trifásico 208/120 V?
+  respuesta: Fases amarillo, azul y rojo; neutro blanco; tierra de protección verde (o verde con franjas amarillas) o desnudo.
+  explicacion: En sistemas monofásicos 120 V y 120/240 V las fases se identifican en negro. Confirma la tabla de código de colores en la versión vigente.
+  fuente: RETIE, tabla de código de colores para conductores.
+
+- id: N05
+  tema: normativa
+  nivel: 2
+  pregunta: ¿En qué lugares de una vivienda exige la NTC 2050 tomacorrientes con protección GFCI (falla a tierra)?
+  respuesta: >-
+    En baños, cocinas (tomas que sirven los mesones), exteriores, garajes, sótanos sin acabar y
+    cerca de lavaplatos, entre otros sitios húmedos que lista la sección 210-8.
+  explicacion: La lista exacta cambia entre ediciones; revisa la sección 210-8 de la edición que aplique al proyecto.
+  fuente: NTC 2050, sección 210-8.
+
+- id: N06
+  tema: normativa
+  nivel: 1
+  pregunta: ¿Qué entidad expide la matrícula profesional de un ingeniero electricista en Colombia y por qué importa en los planos?
+  respuesta: >-
+    El CONTE (Consejo Profesional Nacional de Ingenierías Eléctrica, Mecánica y Profesiones Afines).
+    Los diseños y la declaración de cumplimiento RETIE los firma un profesional con matrícula vigente;
+    el número va en el rótulo del plano.
+  fuente: Ley 51 de 1986; RETIE.
+
+- id: N07
+  tema: normativa
+  nivel: 3
+  pregunta: ¿Qué valores máximos de resistencia de puesta a tierra da como referencia el RETIE?
+  respuesta: >-
+    Valores de referencia: 1 Ω para subestaciones de alta y extra alta tensión, 10 Ω para
+    subestaciones de media tensión, 10 Ω para protección contra rayos, 20 Ω para estructuras de
+    líneas de transmisión y 25 Ω para el neutro de acometida en baja tensión.
+  explicacion: Son valores de referencia; el criterio principal del RETIE es que las tensiones de paso y contacto queden dentro de lo tolerable. Verifica la tabla en la versión vigente.
+  fuente: RETIE, tabla de valores de referencia para resistencia de puesta a tierra.
+
+- id: N08
+  tema: normativa
+  nivel: 2
+  pregunta: ¿Qué es el RETILAP y cuándo lo necesitas en un proyecto eléctrico?
+  respuesta: >-
+    Es el Reglamento Técnico de Iluminación y Alumbrado Público del MinEnergía. Aplica cuando el
+    proyecto incluye diseño de iluminación (niveles de iluminancia, uniformidad, eficiencia) y
+    alumbrado público. Suele pedirse junto con el RETIE en proyectos comerciales y viales.
+  fuente: RETILAP, MinEnergía.

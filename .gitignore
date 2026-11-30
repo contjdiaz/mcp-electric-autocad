@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/progreso.db
+salidas/*
+!salidas/.gitkeep
+biblioteca/*
+!biblioteca/LEEME.md
+descargas/
+informes/
+tests/out/
+# Datos personales: viven en tu PC y en la memoria del agente, no en el repositorio público.
+agents/*/memory/perfil/perfil.md
+agents/*/memory/perfil/criterios.md

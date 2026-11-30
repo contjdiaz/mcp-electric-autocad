@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "origin": {
+    "base_url": "https://api.anthropic.com",
+    "organization_id": "18c9eecb-a718-4481-b1b6-77259cdd66aa",
+    "workspace_id": "wrkspc_01R7zY5cseKwimEfaB5yFXLG"
+  },
+  "resources": {
+    "./agents/ofertas-electricista/agent.md": {
+      "kind": "agent",
+      "id": "agent_01HXeiWDxsD7dAjGmNT4JLnF",
+      "version": "1",
+      "hash": "5e0d0c69ec10a42e36278419c80923bf",
+      "remote_hash": "3f1ea9ed3b27d706106f3d97a464cbe6",
+      "stamp": "1"
+    },
+    "./agents/ofertas-electricista/deployment-lunes.yaml": {
+      "kind": "deployment",
+      "id": "depl_01Vgb7YwaWSLnUyGuFJFy4dc",
+      "hash": "92c0d43bdfb1bbb39c11eb73d7d0f8ef",
+      "remote_hash": "92c0d43bdfb1bbb39c11eb73d7d0f8ef",
+      "stamp": "2026-11-30T21:43:21.276090Z"
+    },
+    "./agents/ofertas-electricista/environment.yaml": {
+      "kind": "environment",
+      "id": "env_0171RmDoPSeTXMQK8hfvJA69",
+      "hash": "a995f533d43332405febc2442fef7c96",
+      "remote_hash": "cd1561e4d357de65ab954e1bf5f2aba8",
+      "stamp": "2026-11-30T21:37:53.170426Z"
+    },
+    "./agents/ofertas-electricista/memory_store-ofertas.yaml": {
+      "kind": "memory_store",
+      "id": "memstore_01NHt4Y94YBmgQwRioEuzPFR",
+      "hash": "e2af6b6904d1c73575f57ca65975bdd8",
+      "remote_hash": "e2af6b6904d1c73575f57ca65975bdd8",
+      "stamp": "2026-11-30T21:37:53.524435Z"
+    },
+    "./agents/ofertas-electricista/memory_store-perfil.yaml": {
+      "kind": "memory_store",
+      "id": "memstore_01LfyvhffZnD9LPnsmo74GGb",
+      "hash": "c67be5b0344f6bdc0cbda71f3b895f20",
+      "remote_hash": "c67be5b0344f6bdc0cbda71f3b895f20",
+      "stamp": "2026-11-30T21:37:53.743362Z"
+    },
+    "./skills/ofertas-junior-electrico": {
+      "kind": "skill",
+      "id": "skill_01PbW5MBuDKFVMXEL1nmXiRC",
+      "version": "skver_01GnKizxaNPTEJDm1K6H9wvJ",
+      "hash": "0b4d8698cc87610a7d954eb5657e1f69",
+      "stamp": "skver_01GnKizxaNPTEJDm1K6H9wvJ"
+    }
+  }
+}

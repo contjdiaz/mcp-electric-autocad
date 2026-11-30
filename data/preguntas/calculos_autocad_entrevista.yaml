@@ -1,0 +1,139 @@
+- id: C01
+  tema: calculos
+  nivel: 2
+  pregunta: >-
+    Un circuito de 120 V lleva 15 A a 15 m del tablero con 12 AWG de cobre (R ≈ 6,5 Ω/km).
+    ¿Cuál es la caída de tensión y cumple el 3 %?
+  respuesta: >-
+    ΔV = 2 · I · R · L = 2 · 15 · 6,5 · 0,015 = 2,93 V, que es 2,4 % de 120 V. Sí cumple el 3 %.
+    A 30 m serían 5,85 V (4,9 %) y habría que subir de calibre.
+  explicacion: En monofásico la corriente va y vuelve, por eso el factor 2. Puedes verificarlo con la tool calcular_circuito.
+  fuente: NTC 2050 sección 210-19 (nota sobre caída de tensión).
+
+- id: C02
+  tema: calculos
+  nivel: 1
+  pregunta: ¿Qué límites de caída de tensión recomienda la NTC 2050?
+  respuesta: 3 % para el circuito ramal y 5 % en total entre alimentador y ramal hasta la salida más lejana.
+  fuente: NTC 2050 secciones 210-19 y 215-2 (notas).
+
+- id: C03
+  tema: calculos
+  nivel: 2
+  pregunta: ¿Qué es una carga continua y cómo cambia el cálculo de la protección?
+  respuesta: >-
+    Es una carga que opera a corriente máxima durante 3 horas o más (por ejemplo, iluminación de un
+    local comercial). La protección y el conductor se dimensionan para el 125 % de esa corriente.
+  fuente: NTC 2050 secciones 210-19, 210-20 y artículo 100 (definiciones).
+
+- id: C04
+  tema: calculos
+  nivel: 3
+  pregunta: ¿Por qué para circuitos de 100 A o menos se usa la columna de 60 °C de la tabla de ampacidad aunque el cable sea THHN de 90 °C?
+  respuesta: >-
+    Porque la ampacidad la limita el punto más débil, que suelen ser los terminales del breaker o
+    del equipo. Para 100 A o menos (o calibres de 14 a 1 AWG), si los terminales no están marcados
+    para 75 °C, se usa la columna de 60 °C. La columna de 90 °C solo sirve como base para aplicar
+    factores de corrección y ajuste.
+  fuente: NTC 2050 sección 110-14(c).
+
+- id: C05
+  tema: calculos
+  nivel: 2
+  pregunta: ¿Cómo cambian la ampacidad de un conductor la temperatura ambiente y el número de conductores en un tubo?
+  respuesta: >-
+    Se aplican factores de corrección por temperatura (por encima de 30 °C la ampacidad baja) y de
+    ajuste cuando hay más de 3 conductores portadores de corriente en la misma canalización (por
+    ejemplo, de 4 a 6 conductores se toma el 80 %).
+  fuente: NTC 2050 tabla 310-16 (notas) y sección 310-15.
+
+- id: A01
+  tema: autocad
+  nivel: 1
+  pregunta: ¿Qué diferencia hay entre un bloque simple y un bloque con atributos en AutoCAD, y para qué sirven los atributos en un plano eléctrico?
+  respuesta: >-
+    Un bloque es un símbolo reutilizable. Un bloque con atributos lleva campos de texto (ATTDEF) que
+    se llenan en cada inserción, por ejemplo el circuito o la potencia. Con DATAEXTRACTION se
+    exportan a una tabla para contar salidas por circuito y armar el cuadro de cargas.
+  fuente: Ayuda de AutoCAD (BLOCK, ATTDEF, DATAEXTRACTION).
+
+- id: A02
+  tema: autocad
+  nivel: 1
+  pregunta: ¿Qué es el espacio modelo y el espacio papel (layouts) y cómo se maneja la escala?
+  respuesta: >-
+    En el espacio modelo se dibuja a tamaño real (1:1). En el espacio papel se arma la hoja de
+    impresión con ventanas gráficas (viewports) que muestran el modelo a una escala (1:50, 1:100).
+    Los textos y cotas usan escala anotativa para verse del mismo tamaño en cualquier escala.
+  fuente: Ayuda de AutoCAD (LAYOUT, MVIEW, anotatividad).
+
+- id: A03
+  tema: autocad
+  nivel: 2
+  pregunta: ¿Para qué se usa una referencia externa (XREF) en un plano eléctrico?
+  respuesta: >-
+    Para traer el plano arquitectónico como fondo sin copiarlo. Si el arquitecto cambia su plano, la
+    referencia se actualiza. El eléctrico dibuja solo sus capas encima y puede atenuar o bloquear la
+    referencia.
+  fuente: Ayuda de AutoCAD (XREF / ATTACH).
+
+- id: A04
+  tema: autocad
+  nivel: 1
+  pregunta: ¿Cómo organizarías las capas de un plano eléctrico?
+  respuesta: >-
+    Una capa por tipo de elemento con un prefijo de disciplina, por ejemplo E-ILUMINACION, E-TOMAS,
+    E-CIRCUITOS, E-TABLEROS, E-TEXTOS, con colores y grosores que definen la impresión. Nada se
+    dibuja en la capa 0 salvo dentro de los bloques. Esto permite apagar, filtrar y contar por capa.
+  fuente: Buenas prácticas CAD (convenciones tipo AIA / ISO 13567).
+
+- id: A05
+  tema: autocad
+  nivel: 2
+  pregunta: ¿Qué diferencia hay entre DWG y DXF?
+  respuesta: >-
+    DWG es el formato nativo y binario de AutoCAD. DXF es un formato de intercambio documentado
+    (texto o binario) que otros programas pueden leer y escribir. Este MCP analiza DXF; los DWG se
+    convierten con AutoCAD o con el ODA File Converter.
+  fuente: Documentación de Autodesk sobre DXF.
+
+- id: E01
+  tema: entrevista
+  nivel: 1
+  pregunta: '"Cuéntame de un proyecto de diseño eléctrico que hayas hecho." ¿Cómo estructuras la respuesta?'
+  respuesta: >-
+    Con el método STAR: Situación (qué era el proyecto), Tarea (qué te tocaba a ti), Acción (qué
+    hiciste: cálculos, normas que aplicaste, software, decisiones) y Resultado (qué se logró, con un
+    dato concreto). Para un recién graduado sirve la tesis, la práctica o un diseño de clase.
+  fuente: Técnica de entrevista por competencias.
+
+- id: E02
+  tema: entrevista
+  nivel: 3
+  pregunta: '"En obra encuentras que lo instalado no cumple el RETIE aunque el plano esté aprobado. ¿Qué haces?"'
+  respuesta: >-
+    Detener esa actividad si hay riesgo, documentar el hallazgo con fotos y referencias a la norma,
+    informar al residente o director de obra y al diseñador, proponer la corrección y no firmar ni
+    energizar hasta que se corrija. La responsabilidad de la declaración de cumplimiento es personal.
+  fuente: RETIE; ética profesional (Ley 842 de 2003).
+
+- id: E03
+  tema: entrevista
+  nivel: 1
+  pregunta: ¿Cuáles son las cinco reglas de oro para trabajar sin tensión?
+  respuesta: >-
+    1) Corte efectivo de todas las fuentes de tensión. 2) Bloqueo de los equipos de corte y
+    señalización. 3) Verificar la ausencia de tensión. 4) Poner a tierra y en cortocircuito todas
+    las posibles fuentes. 5) Señalizar y delimitar la zona de trabajo.
+  fuente: RETIE (trabajos en instalaciones desenergizadas).
+
+- id: E04
+  tema: entrevista
+  nivel: 2
+  pregunta: ¿Qué software se usa en diseño eléctrico en Colombia y para qué sirve cada uno?
+  respuesta: >-
+    AutoCAD (o AutoCAD Electrical) para planos; DIALux o Relux para cálculo de iluminación
+    (RETILAP); ETAP, DIgSILENT o similares para flujo de carga, cortocircuito y coordinación;
+    herramientas de fabricantes (por ejemplo Ecodial) para seleccionar protecciones; Excel para
+    cuadros de carga y presupuestos.
+  fuente: Práctica del sector.

@@ -1,0 +1,83 @@
+- id: PR01
+  tema: protecciones
+  nivel: 1
+  pregunta: ¿Cómo funciona un interruptor termomagnético?
+  respuesta: >-
+    Tiene dos disparos. El térmico (bimetálico) actúa contra sobrecargas con una curva de tiempo
+    inverso: más corriente, disparo más rápido. El magnético (bobina) actúa casi instantáneamente
+    contra cortocircuitos.
+  fuente: IEC 60898 / UL 489.
+
+- id: PR02
+  tema: protecciones
+  nivel: 2
+  pregunta: ¿Qué diferencia hay entre un breaker convencional y un GFCI o diferencial?
+  respuesta: >-
+    El breaker protege los conductores contra sobrecorriente. El GFCI o diferencial mide la
+    diferencia entre la corriente que sale por la fase y la que vuelve por el neutro; si se escapa
+    corriente a tierra (por ejemplo a través de una persona) dispara. Protege personas: los GFCI de
+    norma UL disparan con unos 5 mA, los diferenciales IEC para personas con 30 mA.
+  fuente: UL 943; IEC 61008.
+
+- id: PR03
+  tema: protecciones
+  nivel: 3
+  pregunta: ¿Qué es la selectividad (coordinación) de protecciones y cómo la verificas?
+  respuesta: >-
+    Es que ante una falla dispare solo la protección más cercana a ella, y no las de aguas arriba,
+    para dejar sin servicio la menor parte posible de la instalación. Se verifica superponiendo
+    las curvas tiempo-corriente de las protecciones en serie (o con las tablas de selectividad del
+    fabricante) para la corriente de falla esperada.
+  fuente: Coordinación de protecciones; catálogos de fabricantes.
+
+- id: PR04
+  tema: protecciones
+  nivel: 2
+  pregunta: ¿Por qué un circuito con conductor 12 AWG de cobre no debe llevar un breaker mayor de 20 A?
+  respuesta: >-
+    Porque la norma limita la protección de los conductores pequeños: 14 AWG a 15 A, 12 AWG a 20 A
+    y 10 AWG a 30 A, aunque su ampacidad en la tabla sea mayor.
+  fuente: NTC 2050 sección 240-3 (NEC 240.4(D)).
+
+- id: PR05
+  tema: protecciones
+  nivel: 2
+  pregunta: ¿Qué es la capacidad de interrupción (kA) de un interruptor y cómo la escoges?
+  respuesta: >-
+    Es la corriente de cortocircuito máxima que el interruptor puede despejar sin dañarse. Debe ser
+    mayor o igual que la corriente de cortocircuito disponible en el punto donde se instala, que se
+    calcula desde el transformador y la impedancia de la acometida.
+  fuente: NTC 2050 sección 110-9.
+
+- id: T01
+  tema: puesta_a_tierra
+  nivel: 2
+  pregunta: ¿Qué diferencia hay entre el neutro, el conductor de puesta a tierra de equipos y el electrodo de puesta a tierra?
+  respuesta: >-
+    El neutro es un conductor activo que lleva la corriente de retorno de las cargas. El conductor
+    de tierra de equipos (verde) une las partes metálicas y solo lleva corriente durante una falla,
+    para hacer disparar la protección. El electrodo (varilla, malla) conecta el sistema con la
+    tierra física. Neutro y tierra se unen en un solo punto, en el tablero principal o la acometida;
+    en los subtableros van separados.
+  fuente: NTC 2050 sección 250; RETIE.
+
+- id: T02
+  tema: puesta_a_tierra
+  nivel: 2
+  pregunta: ¿Cómo se mide la resistencia de puesta a tierra?
+  respuesta: >-
+    Con un telurómetro por el método de caída de potencial: se inyecta corriente entre el electrodo
+    y una pica auxiliar lejana, y se mide la tensión con una segunda pica ubicada a cerca del 62 %
+    de la distancia. Se repite moviendo la pica para confirmar una zona plana de lectura.
+  fuente: IEEE 81.
+
+- id: T03
+  tema: puesta_a_tierra
+  nivel: 3
+  pregunta: ¿Qué son la tensión de paso y la tensión de contacto?
+  respuesta: >-
+    Tensión de paso es la diferencia de potencial entre los dos pies de una persona (separados
+    alrededor de 1 m) durante una falla a tierra. Tensión de contacto es la diferencia entre la mano
+    que toca una estructura y los pies. El diseño del sistema de puesta a tierra debe mantener las
+    dos por debajo de los valores tolerables.
+  fuente: IEEE 80; RETIE.
